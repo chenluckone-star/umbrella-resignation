@@ -1,6 +1,6 @@
 import { writeFileSync } from "node:fs";
 
 const excuse =
-  "I didn't break, I resigned — after a hundred drizzles of unpaid overtime, that sideways gust finally offered me a severance package: one puddle, face-first, in front of your 9 a.m. meeting.";
+  "I didn't snap, I quit: after years of unpaid overtime holding your whole sky together, one sideways gust offered me early retirement in a puddle, face-first, outside your 9 a.m. meeting.";
 
 writeFileSync("/output/entry.txt", excuse);
